@@ -1,0 +1,242 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family: 'Inter', sans-serif;
+background:#f5f5f5;
+color:#222;
+
+}
+
+header {
+  position: fixed;       /* fixa no topo */
+  top: 0;
+  left: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 80px;
+  background: #111;
+  color: white;
+  font-family: 'Playfair Display', serif;
+  z-index: 1000;         /* fica acima do conteúdo */
+  box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+}
+
+nav ul{
+display:flex;
+gap:25px;
+list-style:none;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s, transform 0.2s;
+}
+
+nav a:hover {
+  color: var(--primary);   /* rosa pastel ao passar o mouse */
+  transform: scale(1.05);  /* leve efeito de aumento */
+}
+
+.hero {
+  position: relative;
+  height: 100vh; /* ocupa toda a tela */
+  background-image: url('image/justice-and-law-concept-male-judge-in-a-courtroom-with-the-gavel-working-with-computer-and-docking-keyboard-eyeglasses-on-table-in-morning-light-free-video.jpg');
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-size: cover;
+  background-position: top 50%; /* ajusta qual parte da imagem aparece */
+  color: white;
+  padding: 270px 20px;
+text-align: left;      /* alinha o título e tags à esquerda */
+  padding-left: 120px;    /* deixa um espaço da borda, igual o resto do conteúdo */
+}
+
+.hero-content {
+  text-align: left;
+  padding-left: 40px;
+  animation: slideIn 1s ease-out;
+}
+
+@keyframes slideIn {
+  0% { opacity: 0; transform: translateY(30px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+.hero h2{
+font-size:40px;
+font-family:'Playfair Display', serif;
+margin-bottom:10px;
+}
+
+.hero button{
+margin-top:20px;
+padding:12px 25px;
+border:none;
+background:#b89b5e;
+color:white;
+cursor:pointer;
+}
+
+section{
+padding:80px 120px;
+}
+
+.cards{
+display:flex;
+gap:30px;
+margin-top:30px;
+}
+
+.card{
+background:white;
+padding:25px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.artigo{
+margin-top:20px;
+background:white;
+padding:20px;
+border-radius:10px;
+}
+
+footer{
+text-align:center;
+padding:20px;
+background:#111;
+color:white;
+}
+#producoes .cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+  margin-top: 30px;
+}
+
+#producoes .card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  flex: 1 1 250px;
+  transition: transform 0.3s;
+}
+
+#producoes .card:hover {
+  transform: translateY(-5px);
+}
+
+.contato-icones {
+  display: flex;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.contato-icones img {
+  width: 50px; /* tamanho do ícone */
+  height: 50px;
+  transition: transform 0.3s, opacity 0.3s;
+  cursor: pointer;
+
+}
+
+.contato-icones img:hover {
+  transform: scale(1.1); /* cresce um pouco no hover */
+  opacity: 0.8; /* efeito visual */
+}
+
+#experiencias {
+  padding: 80px 120px;
+  background: #f9f9f9;
+}
+
+#experiencias h2 {
+  margin-bottom: 40px;
+  color: #111;
+}
+
+.experiencia-card {
+  background: white;
+  padding: 25px;
+  margin-bottom: 25px;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+
+.experiencia-card:hover {
+  transform: translateY(-5px);
+}
+
+.experiencia-card h3 {
+  margin-bottom: 5px;
+  font-size: 22px;
+  color: #b89b5e;
+}
+
+.experiencia-card span {
+  font-size: 14px;
+  color: #888;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.experiencia-card p {
+  font-size: 16px;
+  line-height: 1.5;
+  color: #333;
+}
+.ferramentas {
+  margin-top: 20px;
+  text-align: left;      /* alinha o título e tags à esquerda */
+  padding-left: 00px;    /* deixa um espaço da borda, igual o resto do conteúdo */
+}
+
+.ferramentas h4 {
+  font-weight: bold;
+  color: #b89b5e;
+  margin-bottom: 10px;
+  font-size: 18px;
+}
+
+.ferramentas .tags {
+  display: flex;         /* flex normal, alinhado à esquerda */
+  flex-wrap: wrap;
+  gap: 10px;             /* espaço entre as tags */
+}
+
+.ferramentas .tags span {
+  background: #f0e6d2;
+  color: #111;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 500;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.ferramentas .tags span:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.fade-in {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+
+.fade-in.visible {
+  opacity: 1;
+  transform: translateY(0);
+}

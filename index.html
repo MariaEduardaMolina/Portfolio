@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfólio Jurídico | Maria Eduarda Molina</title>
+
+  <!-- Fontes -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome para ícones se quiser -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Header -->
+  <header>
+  <h1>Molina</h1>
+  <nav>
+    <ul>
+      <li><a href="#sobre">Sobre</a></li>
+      <li><a href="#areas">Áreas</a></li>
+      <li><a href="#producoes">Produções</a></li>
+      <li><a href="#experiencias">Experiências</a></li>
+      <li><a href="#contato">Contato</a></li>
+    </ul>
+  </nav>
+</header>
+
+  <!-- Hero -->
+  <section class="hero fade-in">
+    <h2>Maria Eduarda Rodrigues Molina</h2>
+    <p>Direito Civil | Direito Constitucional | Direito do Consumidor | Direito Empresarial</p>
+    <button class="btn-hero">Abrir Currículo</button>
+  </section>
+
+  <!-- Sobre -->
+  <section id="sobre" class="fade-in">
+    <h2>Sobre</h2>
+    <p>
+      Advogada apaixonada pelo Direito, com experiência em elaboração de petições iniciais, manifestações e acompanhamento processual. Atuação dedicada e organizada, sempre buscando excelência e aprendizado constante.
+    </p>
+  </section>
+
+  
+
+  <!-- Áreas -->
+  <section id="areas" class="fade-in">
+    <h2>Áreas de Interesse</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Direito Civil</h3>
+        <p>Estudo das relações privadas entre indivíduos.</p>
+      </div>
+      <div class="card">
+        <h3>Direito Constitucional</h3>
+        <p>Análise da organização do Estado e direitos fundamentais.</p>
+      </div>
+      <div class="card">
+        <h3>Direito do Consumidor</h3>
+        <p>Proteção jurídica nas relações de consumo.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Produções -->
+  <section id="producoes" class="fade-in">
+    <h2>Produções Jurídicas</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Petição Inicial</h3>
+        <p>Elaboração de petições iniciais, estruturando argumentos jurídicos e fundamentação legal.</p>
+      </div>
+      <div class="card">
+        <h3>Manifestações</h3>
+        <p>Produção de manifestações em processos, apresentando defesas e esclarecimentos técnicos.</p>
+      </div>
+      <div class="card">
+        <h3>Réplica / Contrarrazões</h3>
+        <p>Elaboração de réplicas e contrarrazões, analisando argumentação contrária e fortalecendo a posição do cliente.</p>
+      </div>
+      <div class="card">
+        <h3>Outros Documentos Jurídicos</h3>
+        <p>Elaboração de pareceres, memorandos e análises jurídicas.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experiências -->
+  <section id="experiencias" class="fade-in">
+    <h2>Experiências</h2>
+
+    <div class="experiencia-card">
+      <h3>Estagiária em Direito – De Nicola</h3>
+      <span>04/2025 – Presente</span>
+      <p>
+        Atuação na gestão de alto volume de demandas na área de Direito do Consumidor, com elaboração de petições iniciais e manifestações processuais, análise estratégica de processos e acompanhamento rigoroso de prazos. Responsável pelo atendimento e contato direto com clientes, prestando orientações e garantindo alinhamento das informações processuais. Experiência na utilização dos sistemas Projuris, E-SAJ e EPROC, além do Pacote Office.
+      </p>
+      <!-- Ferramentas -->
+  <div class="ferramentas fade-in" id="sistemas">
+    <h4>Ferramentas e Sistemas:</h4>
+    <div class="tags">
+      <span>Projuris</span>
+      <span>E-SAJ</span>
+      <span>EPROC</span>
+      <span>Pacote Office</span>
+    </div>
+  </div>
+    </div>
+
+    <div class="experiencia-card">
+      <h3>Assistente de Sala II - Lavoisier</h3>
+      <span>02/2024 – 04/2025</span>
+      <p>
+        Atuação como Assistente de Sala II, com supervisão das Assistentes de Sala I e acompanhamento das rotinas operacionais. Suporte à equipe na resolução de intercorrências e gestão de problemas.
+      </p>
+    </div>
+
+  </section>
+
+  <!-- Contato -->
+  <section id="contato" class="fade-in">
+    <h2>Contato</h2>
+    <div class="contato-icones">
+      <a href="mailto:dudamolininha@icloud.com" target="_blank">
+        <img src="image/gmail.png" alt="Email Maria Eduarda" />
+      </a>
+      <a href="https://www.linkedin.com/in/maria-eduarda-molina-8b6364304/" target="_blank">
+        <img src="image/linkedin.png" alt="LinkedIn Maria Eduarda" />
+      </a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2026 - Maria Eduarda Rodrigues Molina</p>
+  </footer>
+
+  <!-- JS Fade-in -->
+  <script>
+    const sections = document.querySelectorAll('.fade-in');
+    window.addEventListener('scroll', () => {
+      sections.forEach(sec => {
+        if(sec.getBoundingClientRect().top < window.innerHeight - 50){
+          sec.classList.add('visible');
+        }
+      });
+    });
+  </script>
+
+</body>
+</html>
